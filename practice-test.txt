@@ -1,0 +1,318 @@
+practice test1 :30 marks (1.5 hr)
+
+1.Define Python programming language. Mention any 4 features of Python.
+ans:What is Python?
+Python is a high-level programming language that is easy to read and write.
+It was created to make coding simple and clear, so even beginners can understand it quickly. 
+People use Python for many things like web development, data science, artificial intelligence, automation, and more.
+
+Four Features of Python (in simple English)
+- Easy to Learn and Read
+- Python looks almost like plain English, so it’s simple to understand and write.
+
+- Cross-Platform
+- You can run Python on Windows, Mac, or Linux without changing your code much.
+
+- Large Library Support
+- Python comes with many ready-made tools (called libraries) for tasks like math, web, or machine learning.
+
+- Object-Oriented
+- Python allows you to organize code into reusable blocks (classes and objects), making projects cleaner and easier to manage.
+
+
+#-----------------------------------------------------------------------------------------------------------------------------
+2. Python platform dependent or platform independent? Write advantages of it.
+ans:Python is a platform-independent language.
+-This means that once you write a Python program, you can run it on 
+different operating systems (like Windows, Linux, or Mac) without changing the code much.
+
+Advantages of Platform Independence in Python
+- Write Once, Run Anywhere
+- You don’t need to rewrite your program for each operating system. The same code works everywhere.
+
+- Saves Time and Effort
+- Developers don’t waste time fixing code for different platforms, making projects faster to complete.
+
+- Easy Collaboration
+- Teams using different systems (Windows, Mac, Linux) can share and run the same Python code smoothly.
+
+- Wide Usage
+- Because Python runs on many platforms, it’s popular in industries like web development, data science, and AI.
+
+#-----------------------------------------------------------------------------------------------------------------------------
+3. Who created Python and in which year was it released?
+ans: Python was created by Guido van Rossum in 1989, and 
+its first official release came in 1991. It was developed at Centrum Wiskunde & Informatica (CWI) 
+in the Netherlands as a successor to the ABC language, with a focus on simplicity and readability.
+
+Key Facts About Python’s Origin
+- Creator: Guido van Rossum (Dutch programmer)
+- Started: December 1989 (development began at CWI, Netherlands)
+- First Release: February 1991 (Python 0.9.0)
+- Reason for Name: Inspired by the BBC comedy series Monty Python’s Flying Circus
+- Goal: To make programming easier, more readable, and powerful compared to languages like C++ or Java
+
+#--------------------------------------------------------------------------------------------------------------------------
+ 4. What is a variable in Python? Write one simple example.
+ans:A variable in Python is like a container that stores data.
+It has a name (identifier) and holds a value that can change while the program runs.
+Think of it like a label on a box: the label is the variable name, and the item inside the box is the value.
+
+Example in Python:
+# Creating a variable
+name = "Ruchika"
+# Printing the variable
+print(name)  #output :Ruchika
+
+Here:
+- name is the variable.
+- "Ruchika" is the value stored inside it.
+- print(name) shows the value of the variable.
+
+#--------------------------------------------------------------------------------------------------------------------------
+5. Write any two differences between a list and a tuple.
+ans : Here are two simple differences:
+- Mutability
+- List: Can be changed (you can add, remove, or update elements).
+- Tuple: Cannot be changed once created (it is fixed/immutable).
+
+- Syntax
+- List: Written with square brackets [ ]
+Example: my_list = [1, 2, 3]
+- Tuple: Written with round brackets ( )
+Example: my_tuple = (1, 2, 3)
+
+#----------------------------------------------------------------------------------------------------------------------------
+6. Explain the set data type in Python with a suitable example.
+ans:Set Data Type in Python
+A set in Python is a collection of unique items.
+- It does not allow duplicate values.
+- The items inside a set are unordered (they don’t have a fixed position).
+- Sets are written with curly braces { }.
+
+ex: # Creating a set
+fruits = {"apple", "banana", "orange", "apple"}
+
+print(fruits)  #output:{'apple', 'banana', 'orange'}
+
+Key Points About Sets:
+- Useful when you want to store unique values.
+- You can perform mathematical operations like union, intersection, and difference.
+
+#----------------------------------------------------------------------------------------------------------------------------
+7. Explain the dictionary (dict) data type in Python with a suitable example.
+ans:Dictionary (dict) Data Type in Python
+A dictionary in Python is a collection of data stored as key–value pairs.
+- Each item has a key (like a name or label) and a value (the data linked to that key).
+- Keys must be unique, but values can be repeated.
+- Dictionaries are written with curly braces { }.
+
+Example of a Dictionary:
+# Creating a dictionary
+student = {
+    "name": "Ruchika",
+    "age": 22,
+    "course": "Computer Engineering"
+}
+
+# Accessing values using keys
+print(student["name"])
+print(student["course"]) #output:Ruchika
+                                 Computer Engineering
+
+Key Points About Dictionaries
+- Fast way to look up data using a key.
+- Useful for storing related information together (like details of a student, product, or employee).
+- Values can be of any data type (numbers, strings, lists, even other dictionaries).
+
+#--------------------------------------------------------------------------------------------------------------------------
+8. Explain any five methods of list in Python. (3 Marks)
+ans:Five Common List Methods in Python  
+
+1. append()
+- Adds an item to the end of the list.
+numbers = [1, 2, 3]
+numbers.append(4)
+print(numbers)   # [1, 2, 3, 4]
+
+2. insert()
+- Adds an item at a specific position (index)
+fruits = ["apple", "banana"]
+fruits.insert(1, "orange")
+print(fruits)   # ['apple', 'orange', 'banana']
+
+3.remove()
+- Removes the first occurrence of a specific item.
+colors = ["red", "blue", "green", "blue"]
+colors.remove("blue")
+print(colors)   # ['red', 'green', 'blue']
+
+4.pop()
+- Removes an item at a given index (default: last item) and returns it.
+items = [10, 20, 30]
+removed = items.pop()
+print(items)    # [10, 20]
+print(removed)  # 30
+
+5. sort()
+- Arranges the list items in ascending order (by default).
+nums = [5, 2, 8, 1]
+nums.sort()
+print(nums)   # [1, 2, 5, 8]
+
+#-------------------------------------------------------------------------------------------------
+9.Explain any five methods of dictionary in Python with examples.
+ans:- 
+- keys()
+- Returns all the keys in the dictionary.
+ex:
+student = {"name": "Ruchika", "age": 22, "course": "CE"}
+print(student.keys()) #Output:dict_keys(['name', 'age', 'course'])
+
+- values()
+- Returns all the values in the dictionary.
+ex:
+print(student.values()) #output :dict_values(['Ruchika', 22, 'CE'])
+
+- items()
+- Returns key–value pairs as tuples.
+ex:
+print(student.items()) #output:dict_items([('name', 'Ruchika'), ('age', 22), ('course', 'CE')])
+
+- get()
+- Returns the value for a given key. If the key doesn’t exist, 
+  it returns None instead of an error.
+ex:print(student.get("name"))     # Ruchika
+   print(student.get("marks"))    # None
+
+- update()
+- Adds or changes key–value pairs in the dictionary.
+ex:student.update({"age": 23, "marks": 90})
+   print(student)    #output:{'name': 'Ruchika', 'age': 23, 'course': 'CE', 'marks': 90}
+
+#---------------------------------------------------------------------------------------------------
+10. Explain the for loop in Python. Write a program to demonstrate its working.
+ans:For Loop in Python :
+A for loop in Python is used to repeat a block of code for each item in a sequence (like a list, tuple, string, or range).
+It helps when you want to do something multiple times without writing the same code again and again.
+
+Syntax of for loop:
+for variable in sequence:
+    # code to run
+- variable → takes each value from the sequence one by one.
+- sequence → can be a list, tuple, string, or range.
+
+Example Program: Print Numbers from 1 to 5
+# Using for loop with range
+for i in range(1, 6):
+    print(i)
+
+Output:
+1
+2
+3
+4
+5
+
+
+Example Program: Print Each Item in a List
+fruits = ["apple", "banana", "orange"]
+
+for fruit in fruits:
+    print(fruit)
+
+Output:
+apple
+banana
+orange
+
+#----------------------------------------------------------------------------------------------
+11. How do you iterate all values from a dictionary? Explain with an example.
+ans:Iterating All Values from a Dictionary in Python
+To iterate all values from a dictionary, you can use the .values() method inside a for loop.
+This allows you to go through each value one by one.
+
+Example Program:
+# Creating a dictionary
+student = {
+    "name": "Ruchika",
+    "age": 22,
+    "course": "Computer Engineering"
+}
+
+# Iterating through all values
+for value in student.values():
+    print(value)
+
+Output:Ruchika
+       22
+       Computer Engineering       
+
+Explanation
+- student.values() → gives all the values in the dictionary.
+- for value in student.values(): → goes through each value one by one.
+- print(value) → prints each value.
+
+#--------------------------------------------------------------------------------------------
+12. How do you iterate all keys and values from a dictionary? Explain with an example.
+ans:Iterating All Keys and Values from a Dictionary in Python
+To go through both keys and values in a dictionary, you use the .items() method inside a for loop.
+This gives you each key–value pair as a tuple, which you can unpack into two variables.
+
+Example Program:
+
+# Creating a dictionary
+student = {
+    "name": "Ruchika",
+    "age": 22,
+    "course": "Computer Engineering"
+}
+
+# Iterating through keys and values
+for key, value in student.items():
+    print(key, ":", value)
+
+Output:
+name : Ruchika
+age : 22
+course : Computer Engineering
+
+Explanation
+- student.items() → returns all key–value pairs.
+- for key, value in student.items(): → takes each pair and splits it into key and value.
+- print(key, ":", value) → shows both the key and its corresponding value.
+
+#--------------------------------------------------------------------------------------------------
+other ques:
+
+advantages of independent:
+ Advantages of Python being **Platform Independent**
+- **Write Once, Run Anywhere** → Same code works on Windows, Linux, Mac without changes.  
+- **Saves Time** → No need to rewrite programs for different systems.  
+- **Easy Collaboration** → Teams using different operating systems can share code easily.  
+- **Wide Adoption** → Because it runs everywhere, Python is used in web apps, AI, data science, etc.  
+
+---
+
+### 📜 Python Versions and Timeline
+- **1989** → Guido van Rossum started developing Python.  
+- **1991** → First release (Python 0.9.0).  
+- **2000** → Python 2.0 released (added garbage collection, list comprehensions).  
+- **2008** → Python 3.0 released (major changes, not fully backward compatible).  
+- **Now** → Python 3.x is the standard version used worldwide.  
+
+---
+
+### 🏛 Python “kiske under aati hai” (Who maintains Python?)
+- Python is managed by the **Python Software Foundation (PSF)**, a non-profit organization.  
+- PSF supports Python development, community events, and keeps the language open-source.  
+
+### 👨‍💻 Who Uses Python?
+Python is used by:  
+- **Tech Companies** → Google, Microsoft, Netflix, Instagram, YouTube.  
+- **Data Science & AI** → Researchers, machine learning engineers.  
+- **Web Developers** → For websites and APIs.  
+- **Students & Beginners** → Because it’s easy to learn.  
+- **Automation Experts** → To write scripts that save time.  
+
+
